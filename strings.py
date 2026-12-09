@@ -11,5 +11,12 @@ print(str2[3])#indexing
 print(str2[3:6])#slicing
 print(str2[3:])#[3:len(str)]
 print(str2[:5])#[0:5]
-print(str2[-3:-1])#negative index
+#print(str2[-3:-1])#negative index
+str4="my name is avijeet"
+print(str4.endswith("eet"))
+print(str4.capitalize())
+print(str4.replace("e","o"))
+print(str4.find("a"))
+print(str4.count("e"))
+
 
