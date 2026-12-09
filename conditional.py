@@ -17,4 +17,4 @@ elif(marks<90 and marks>=80):
 else:
     grade="a"  
 
-print("grade of the student",grade)     
+print("grade of the student",grade)
