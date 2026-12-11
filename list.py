@@ -1,0 +1,21 @@
+#student=["karan",45,23,78,"delhi"]
+student=[12,45,23,78,35]
+#student[0]="arjun"
+print(student[0])
+print(student[1:3])
+student.append(4)
+print(student)
+print(student[0:6])
+student.sort()
+print(student)
+student.sort(reverse=True)
+print(student)
+student1=[12,45,23,78,35,45]
+student1.reverse()
+print(student1)
+student1.insert(2,13)
+print(student1)
+student1.remove(45)#remove first occurrence element
+print(student1)
+student1.pop(4)
+print(student1)
