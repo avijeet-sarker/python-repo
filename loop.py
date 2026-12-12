@@ -38,3 +38,9 @@ while i<=5:
         continue
     print(i)
     i+=1 
+
+num=[1,2,43,56,13,15,45,67,23,56]   
+for val in num:
+    print(val)
+else:
+    print("end")    
